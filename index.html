@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark">
+    <header class="text-center text-white">
+        EXAMEN - CONTADOR DE TAREAS 
+    </header>
+    <main>
+        <div class="container">
+            <div class="card">
+                <div class="card-header" id="header_info"> Lista de Tareas</div>
+                <div class="card-body" >
+                    <ul class="list-group list-group-flush" id="listaPersonas">
+                        <li class="list-group-item"></li>
+                    </ul>
+                    
+                </div>
+            </div>
+            <div class="d-grid gap-2">
+                <button
+                    type="button"
+                    name="btn_mostrar"
+                    id="btn_mostrar"
+                    class="btn btn-primary"
+                >
+                    Mostar Tareas
+                </button>
+            </div>
+            <div class="d-grid gap-2">
+                <button
+                    type="button"
+                    name="btn_contar"
+                    id="btn_contar"
+                    class="btn btn-primary"
+                >
+                    Contar Tareas
+                </button>
+            </div>
+            <div
+                class="row justify-content-center align-items-center g-2 text-white"
+            >
+                <div class="col" id="completadas"> </div>
+                <div class="col" id="pendientes"></div>
+            </div>
+            
+            
+        </div>
+    </main>
+    <footer class="text-center text-white">
+        c ESPE 2025
+    </footer>
+    <script src="./public/js/script.js"></script>
+    
+</body>
+</html>
